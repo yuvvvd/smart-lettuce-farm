@@ -2,7 +2,7 @@
 
 A compact indoor lettuce farm (fits in a 40 × 40 × 40 cm box), controlled by an Arduino Uno and simulated in Tinkercad. It keeps the plants lit, misted and at the right temperature with almost no human attention, and fails safely when the tank runs empty, the box overheats or the lid is opened.
 
-**Authors:** Yuv Dookheet (M01126453), Riyana Nursee (M01127632)
+**Authors:** Yuv Dookheet (M01126453)
 
 ## Repository contents
 
